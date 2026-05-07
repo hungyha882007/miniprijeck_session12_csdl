@@ -180,7 +180,7 @@ VALUES
     (1, 3, 'Chao mung ban den voi mang xa hoi!'),
     (2, 1, 'Dung roi, hom nay dep that!'),
     (3, 1, 'Minh co, de minh gui cho ban nhe!'),
-    (3, 2, 'Trang web w3schools kha on do flo!');
+    (3, 2, 'Trang web hihihihhihih kha on do flo!');
 
 INSERT INTO likes(user_id, post_id)
 VALUES
